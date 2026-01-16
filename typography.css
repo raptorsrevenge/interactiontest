@@ -1,0 +1,61 @@
+.text-secondary {
+  color: var(--Component---coreui-component-secondary-text, #737373);
+  font-family: "Source Sans Pro";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.text-primary {
+  color: var(--Component---coreui-component-primary-text, #1A1A1A);
+  font-family: "Source Sans Pro";
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.text-muted-small {
+  color: var(--Component---coreui-component-secondary-text, #737373);
+  text-align: center;
+  font-family: "Source Sans Pro";
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+.text-link {
+  color: var(--Component---coreui-component-action-text, #0063E6);
+  font-family: "Source Sans Pro";
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.text-heading {
+  color: var(--Component---coreui-component-primary-text, #1A1A1A);
+  font-family: "Source Sans Pro";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.text-body {
+  color: var(--Component---coreui-component-primary-text, #1A1A1A);
+  text-align: center;
+  font-family: "Source Sans Pro";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}

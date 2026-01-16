@@ -1,0 +1,213 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid #E6E6E6;
+  border-radius: 8px;
+  width: 740px;
+  margin: 0 auto;
+  margin-top: 64px;
+  height: 100%;
+  transition: height .3s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: visible;
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+}
+
+.stepper {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 8px;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.step-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+}
+
+.circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #F1F0FE;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: background .2s;
+  position: relative;
+}
+
+.circle:hover {
+  background: #E0DFFE;
+}
+
+.circle-pulse::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #C5C0FC;
+  z-index: -1;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  filter: invert(29%) sepia(100%) saturate(3500%) hue-rotate(225deg) brightness(100%) contrast(105%);
+}
+
+.bar {
+  flex: 1 1 auto;
+  min-width: 64px;
+  height: 4px;
+  background: #E6E6E6;
+  border-radius: 10px;
+  margin-top: 18px;
+  align-self: flex-start;
+  cursor: pointer;
+  transition: background .2s, transform .2s;
+  position: relative;
+}
+
+.bar:hover {
+  background: #D0D0D0;
+  transform: scaleX(1.1);
+}
+
+.bar::after {
+  content: 'Tooltip content here';
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #1A1A1A;
+  color: #FFF;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s;
+  margin-bottom: 8px;
+}
+
+.bar:hover::after {
+  opacity: 1;
+}
+
+.bar-active {
+  background: #120AF5;
+  position: relative;
+  transition: transform .2s;
+}
+
+.bar-active:hover {
+  background: #0F08CC;
+  transform: scaleX(1.1);
+}
+
+.bar-active::after {
+  content: 'Tooltip content here';
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #1A1A1A;
+  color: #FFF;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s;
+  margin-bottom: 8px;
+}
+
+.bar-active:hover::after {
+  opacity: 1;
+}
+
+.circle-inactive {
+  background: #F0F0F0;
+}
+
+.circle-inactive:hover {
+  background: #E6E6E6;
+}
+
+.icon-inactive {
+  filter: invert(40%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(95%) contrast(90%);
+}
+
+.cards-exit .row {
+  animation: slideOut .3s forwards;
+}
+
+.cards-enter .row {
+  animation: slideIn .3s forwards;
+}
+
+#cards-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 0;
+  transition: all .3s ease-in-out;
+  min-height: 0;
+}
+
+@keyframes slideOut {
+  to {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

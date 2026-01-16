@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@200..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="card-slot.css">
+    <link rel="stylesheet" href="typography.css">
+    <link rel="stylesheet" href="layout.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="stepper">
+            <div class="step">
+                <div class="circle">
+                    <img src="svgs/eyeClosed.svg" alt="" class="icon">
+                </div>
+                <div class="step-text">
+                    <div class="text-body">Anonymous Visitor</div>
+                    <div class="text-muted-small">Unknown user browsing your website</div>
+                </div>
+            </div>
+            <div class="bar bar-active"></div>
+            <div class="step">
+                <div class="circle circle-pulse">
+                    <img src="svgs/bullseye.svg" alt="" class="icon">
+                </div>
+                <div class="step-text">
+                    <div class="text-body">Known Customer</div>
+                    <div class="text-muted-small">Identified user, profile created</div>
+                </div>
+            </div>
+            <div class="bar"></div>
+            <div class="step">
+                <div class="circle circle-inactive">
+                    <img src="svgs/heart10.svg" alt="" class="icon icon-inactive">
+                </div>
+                <div class="step-text">
+                    <div class="text-body">Loyal Customer</div>
+                    <div class="text-muted-small">Brand Advocate with repeat purchases</div>
+                </div>
+            </div>
+        </div>
+        <div id="cards-container">
+            <div class="row">
+                <div class="card-slot">
+                    <div class="text-muted-small">Anonymous Events</div>
+                    <div class="text-primary">460</div>
+                    <div class="text-link">View</div>
+                </div>
+                <div class="card-slot">
+                    <div class="text-muted-small">Convert Time</div>
+                    <div class="text-primary">540 Days</div>
+                    <div class="text-link">Since 11/28/2023</div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="card-slot">
+                    <div class="text-muted-small">Identified Event</div>
+                    <div class="text-heading">Signed up via email address</div>
+                    <div class="text-link">01/28/2024</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
